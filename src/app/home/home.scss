@@ -1,0 +1,49 @@
+/* Hero Section */
+.hero-section {
+    padding: 100px 0;
+    background: linear-gradient(135deg, rgba(16, 42, 242, 0.9), rgba(10, 20, 100, 1));
+    color: white;
+    clip-path: polygon(0 0, 100% 0, 100% 90%, 0% 100%);
+}
+
+/* Product Cards */
+.product-card {
+    border: none;
+    border-radius: 15px;
+    transition: 0.3s;
+    background: #fff;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+    overflow: hidden;
+}
+.product-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(16, 42, 242, 0.2);
+}
+.product-card img {
+    height: 250px;
+    object-fit: cover;
+}
+
+/* Section Headings */
+.section-title {
+    font-weight: 800;
+    color: #102af2;
+    margin-bottom: 40px;
+    position: relative;
+}
+.section-title::after {
+    content: '';
+    width: 60px;
+    height: 3px;
+    background: #102af2;
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* FAQ Accordion */
+.accordion-button:not(.collapsed) {
+    background-color: rgba(16, 42, 242, 0.1);
+    color: #102af2;
+}
