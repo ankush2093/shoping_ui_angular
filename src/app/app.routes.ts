@@ -1,6 +1,6 @@
 import { Routes } from '@angular/router';
-import { Services } from './services/services';
-import { Home } from './home/home';
+import { Services } from './pages/services/services';
+import { Home } from './pages/home/home';
 
 export const routes: Routes = [
   { path: '', component: Home },        // default page
